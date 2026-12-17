@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 public class RuletkaManager : MonoBehaviour
 {
-    [Header("Elementy do przeci¹gniêcia")]
+    [Header("Elementy do przeciÄ…gniÄ™cia")]
     public RectTransform kolo;
     public TMP_Text saldoText;
     public TMP_Text wynikText;
@@ -15,7 +15,9 @@ public class RuletkaManager : MonoBehaviour
 
     [Header("Ustawienia")]
     public int saldo = 1000;
+
     public string nazwaScenyMenu = "MainHub";
+
     public float czasKrecenia = 3.5f;
 
     private string wybranyKolor = ""; // "czerwone", "czarne", "zielone"
@@ -56,13 +58,13 @@ public class RuletkaManager : MonoBehaviour
 
         if (!int.TryParse(stawkaInput.text, out int stawka) || stawka <= 0)
         {
-            wynikText.text = "Wpisz poprawn¹ stawkê!";
+            wynikText.text = "Wpisz poprawnÄ… stawkÄ™!";
             return;
         }
 
         if (stawka > saldo)
         {
-            wynikText.text = "Za ma³o kasy!";
+            wynikText.text = "Za maÅ‚o kasy!";
             return;
         }
 
@@ -75,7 +77,7 @@ public class RuletkaManager : MonoBehaviour
     {
         czyKreci = true;
         spinButton.interactable = false;
-        wynikText.text = "Ko³o siê krêci...";
+        wynikText.text = "KoÅ‚o siÄ™ krÄ™ci...";
 
         // Losowanie europejskiej ruletki: 0 = zielone, 1-18 = czerwone, 19-36 = czarne
         int numer = Random.Range(0, 37);
@@ -103,11 +105,11 @@ public class RuletkaManager : MonoBehaviour
             int mnoznik = (trafionyKolor == "zielone") ? 14 : 2;
             int wygrana = stawka * mnoznik;
             saldo += wygrana;
-            wynikText.text = $"Wypad³o: {trafionyKolor.ToUpper()}! Wygrywasz {wygrana}$!";
+            wynikText.text = $"WypadÅ‚o: {trafionyKolor.ToUpper()}! Wygrywasz {wygrana}$!";
         }
         else
         {
-            wynikText.text = $"Wypad³o: {trafionyKolor.ToUpper()}. Przegrana.";
+            wynikText.text = $"WypadÅ‚o: {trafionyKolor.ToUpper()}. Przegrana.";
         }
 
         OdswiezSaldo();
