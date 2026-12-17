@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: e45b3607b8542cb45bcd8fce9d5bd380
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5483244306675839864
+    second: wskaznik_0
+  - first:
+      213: 1195354447703397384
+    second: wskaznik_1
+  - first:
+      213: 7345699687001283702
+    second: wskaznik_2
+  - first:
+      213: 5115011036159447991
+    second: wskaznik_3
+  - first:
+      213: 3031722670879589177
+    second: wskaznik_4
+  - first:
+      213: -2722060456231363961
+    second: wskaznik_5
+  - first:
+      213: -810161429984933252
+    second: wskaznik_6
+  - first:
+      213: 1275810457582394424
+    second: wskaznik_7
+  - first:
+      213: -8381540085626767356
+    second: wskaznik_8
+  - first:
+      213: 2541450950119732233
+    second: wskaznik_9
+  - first:
+      213: -5610765004032857951
+    second: wskaznik_10
+  - first:
+      213: -3876556801621494381
+    second: wskaznik_11
+  - first:
+      213: 5703471566375471214
+    second: wskaznik_12
+  - first:
+      213: 873800535778659405
+    second: wskaznik_13
+  - first:
+      213: 6100747165069010521
+    second: wskaznik_14
+  - first:
+      213: -1566810211971394949
+    second: wskaznik_15
+  - first:
+      213: 2383887803955191626
+    second: wskaznik_16
+  - first:
+      213: 8155134921629520545
+    second: wskaznik_17
+  - first:
+      213: -8857057478858366679
+    second: wskaznik_18
+  - first:
+      213: -1333468439421006362
+    second: wskaznik_19
+  - first:
+      213: -4970795994192967516
+    second: wskaznik_20
+  - first:
+      213: 3301698870295192891
+    second: wskaznik_21
+  - first:
+      213: -2228784338047703401
+    second: wskaznik_22
+  - first:
+      213: -5243606642809169143
+    second: wskaznik_23
+  - first:
+      213: -6127257160172580133
+    second: wskaznik_24
+  - first:
+      213: -4798395017098746519
+    second: wskaznik_25
+  - first:
+      213: 7151937695281952540
+    second: wskaznik_26
+  - first:
+      213: -1874506327403504178
+    second: wskaznik_27
+  - first:
+      213: -3980756796324212984
+    second: wskaznik_28
+  - first:
+      213: 6524943558464812681
+    second: wskaznik_29
+  - first:
+      213: 2049980055288747733
+    second: wskaznik_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wskaznik_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1981
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873b81c35a5681c40800000000000000
+      internalID: 5483244306675839864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_1
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1857
+        width: 203
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8045b047980c69010800000000000000
+      internalID: 1195354447703397384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_2
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 2022
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cd86632fa21f560800000000000000
+      internalID: 7345699687001283702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_3
+      rect:
+        serializedVersion: 2
+        x: 1657
+        y: 2036
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b39c78df6b2cf640800000000000000
+      internalID: 5115011036159447991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_4
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2041
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933c647d4b7d21a20800000000000000
+      internalID: 3031722670879589177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_5
+      rect:
+        serializedVersion: 2
+        x: 1682
+        y: 2036
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a1139ef6c493ad0800000000000000
+      internalID: -2722060456231363961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_6
+      rect:
+        serializedVersion: 2
+        x: 1688
+        y: 2032
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a860bc87ab1c4f0800000000000000
+      internalID: -810161429984933252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_7
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 2018
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c5de40ad694b110800000000000000
+      internalID: 1275810457582394424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_8
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 1931
+        width: 317
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408f48d03b9ceab80800000000000000
+      internalID: -8381540085626767356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_9
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 2012
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90437f78c2c054320800000000000000
+      internalID: 2541450950119732233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_10
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 2027
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8ad68b4fe8222b0800000000000000
+      internalID: -5610765004032857951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_11
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 2032
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395f9b7b024b33ac0800000000000000
+      internalID: -3876556801621494381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_12
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 2020
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68c95cdb2dc62f40800000000000000
+      internalID: 5703471566375471214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_13
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 2010
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c02ab25fc502c00800000000000000
+      internalID: 873800535778659405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_14
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 2025
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956e86639353aa450800000000000000
+      internalID: 6100747165069010521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_15
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 2022
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b729dfcd962914ae0800000000000000
+      internalID: -1566810211971394949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_16
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1981
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f922bc355451120800000000000000
+      internalID: 2383887803955191626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_17
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 2012
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a25c13e00cdc2170800000000000000
+      internalID: 8155134921629520545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_18
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 2000
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9212e615629651580800000000000000
+      internalID: -8857057478858366679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_19
+      rect:
+        serializedVersion: 2
+        x: 1692
+        y: 1996
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edcd15f4819e7de0800000000000000
+      internalID: -1333468439421006362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_20
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 2011
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a88133316f240bb0800000000000000
+      internalID: -4970795994192967516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_21
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1998
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35e04f11adf1dd20800000000000000
+      internalID: 3301698870295192891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_22
+      rect:
+        serializedVersion: 2
+        x: 1664
+        y: 1955
+        width: 30
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79666b10474c111e0800000000000000
+      internalID: -2228784338047703401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_23
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 1981
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b1b794a87fa37b0800000000000000
+      internalID: -5243606642809169143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_24
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1976
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2d170931c97faa0800000000000000
+      internalID: -6127257160172580133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_25
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 1985
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96523d9a72da86db0800000000000000
+      internalID: -4798395017098746519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_26
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 1985
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17b107f079c04360800000000000000
+      internalID: 7151937695281952540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_27
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1960
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd54e14d6a6cf5e0800000000000000
+      internalID: -1874506327403504178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_28
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1976
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f8fd1e8c281c8c0800000000000000
+      internalID: -3980756796324212984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_29
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1954
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986b4c588914d8a50800000000000000
+      internalID: 6524943558464812681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wskaznik_30
+      rect:
+        serializedVersion: 2
+        x: 1580
+        y: 1939
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d61f10cffdf27c10800000000000000
+      internalID: 2049980055288747733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wskaznik_0: 5483244306675839864
+      wskaznik_1: 1195354447703397384
+      wskaznik_10: -5610765004032857951
+      wskaznik_11: -3876556801621494381
+      wskaznik_12: 5703471566375471214
+      wskaznik_13: 873800535778659405
+      wskaznik_14: 6100747165069010521
+      wskaznik_15: -1566810211971394949
+      wskaznik_16: 2383887803955191626
+      wskaznik_17: 8155134921629520545
+      wskaznik_18: -8857057478858366679
+      wskaznik_19: -1333468439421006362
+      wskaznik_2: 7345699687001283702
+      wskaznik_20: -4970795994192967516
+      wskaznik_21: 3301698870295192891
+      wskaznik_22: -2228784338047703401
+      wskaznik_23: -5243606642809169143
+      wskaznik_24: -6127257160172580133
+      wskaznik_25: -4798395017098746519
+      wskaznik_26: 7151937695281952540
+      wskaznik_27: -1874506327403504178
+      wskaznik_28: -3980756796324212984
+      wskaznik_29: 6524943558464812681
+      wskaznik_3: 5115011036159447991
+      wskaznik_30: 2049980055288747733
+      wskaznik_4: 3031722670879589177
+      wskaznik_5: -2722060456231363961
+      wskaznik_6: -810161429984933252
+      wskaznik_7: 1275810457582394424
+      wskaznik_8: -8381540085626767356
+      wskaznik_9: 2541450950119732233
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
