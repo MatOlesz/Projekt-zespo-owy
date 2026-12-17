@@ -10,7 +10,7 @@ public class MainMenuController : MonoBehaviour
 
     public void OpenWheelOfFortune()
     {
-        SceneManager.LoadScene("WheelOfFortune");
+        SceneManager.LoadScene("Ruletka");
     }
 
     public void OpenCoinFlip()
