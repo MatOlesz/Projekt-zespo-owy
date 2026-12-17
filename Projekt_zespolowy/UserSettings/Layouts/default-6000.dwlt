@@ -218,8 +218,8 @@ MonoBehaviour:
     y: 0
     width: 473.6
     height: 428
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 202, y: 226}
+  m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 13}
   m_Panes:
   - {fileID: 15}
@@ -273,8 +273,8 @@ MonoBehaviour:
     y: 0
     width: 664.8
     height: 700.8
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 19}
   m_Panes:
   - {fileID: 19}
@@ -707,11 +707,11 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: 52430
+      - m_Data: 52134
       m_LastClickedID:
         m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -1388
+      - m_Data: -1382
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1387,7 +1387,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Kuba
+    - Assets/Alek
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1397,18 +1397,18 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 67
   m_LastFolders:
-  - Assets/Kuba
+  - Assets/Alek
   m_LastFoldersGridSize: 67
   m_LastProjectPath: C:\Users\aaa-k\Documents\GitHub\Projekt-zespo-owy\Projekt_zespolowy
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 60}
+    scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 52136
+    - m_Data: 52134
     m_LastClickedID:
-      m_Data: 52136
+      m_Data: 52134
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 52050
@@ -1416,8 +1416,8 @@ MonoBehaviour:
     - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
-      m_Name: 
-      m_OriginalName: 
+      m_Name: Alek
+      m_OriginalName: Alek
       m_EditFieldRect:
         serializedVersion: 2
         x: 0
@@ -1425,10 +1425,10 @@ MonoBehaviour:
         width: 0
         height: 0
       m_UserData:
-        m_Data: 0
+        m_Data: 52134
       m_IsWaitingForDelay: 0
       m_IsRenaming: 0
-      m_OriginalEventType: 11
+      m_OriginalEventType: 0
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
       m_ClientGUIView: {fileID: 10}
@@ -1476,10 +1476,10 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: 52430
+    - m_Data: 52134
     m_LastClickedEntityId:
-      m_Data: 52430
-    m_HadKeyboardFocusLastEvent: 0
+      m_Data: 52134
+    m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_Data: 64264
     - m_Data: 64020
