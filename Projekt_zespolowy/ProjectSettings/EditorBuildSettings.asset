@@ -15,8 +15,8 @@ EditorBuildSettings:
     path: Assets/Scenes/CoinFlip.unity
     guid: 75e4e6d1bb9097b4c86b070ae49c69c6
   - enabled: 1
-    path: Assets/Scenes/WhellOfFortune.unity
-    guid: 4ba14ba5186eda145a98165c02891121
+    path: Assets/Scenes/Ruletka.unity
+    guid: dacf5e0e8663bcf4e89c1fb44b46a598
   - enabled: 1
     path: Assets/Scenes/RockPaperScissors.unity
     guid: ab1268a81d0419d41b9782730923a996
